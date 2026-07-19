@@ -2,18 +2,19 @@
 
 **AI & Backend Developer** — Computer Science graduate, Kasetsart University (Sriracha Campus)
 
-I build AI-powered chatbots and backend systems. During my internship at Innovate AI Co., Ltd., I developed production chatbots using RAG pipelines (LlamaIndex + Gemini API) with webhook integrations to the LINE platform.
+I build AI chatbots and backend systems with Python. During my internship at Innovate AI Co., Ltd., I developed production chatbots using LlamaIndex, Gemini API, and LINE webhook integrations.
+
+## 🚀 Featured Projects
+
+- **[travel-route-chatbot](https://github.com/Gunqeq/travel-route-chatbot)** — AI travel chatbot on LINE. Understands what users want (intent recognition with Gemini), then suggests routes and attractions using Google Maps and live weather data.
+- **[science-assistant](https://github.com/Gunqeq/science-assistant)** — AI assistant for the Faculty of Science, KU Sriracha. Answers student questions and serves official documents. Deployed on Render.
 
 ## 🔧 Tech Stack
 
 - **Languages:** Python, Java, JavaScript, SQL
 - **Frameworks:** Flask, Node.js, Vue.js, SQLAlchemy
-- **AI & APIs:** Gemini API, LlamaIndex, Hugging Face, OpenAI API, LINE Webhooks
-- **Data & Tools:** Power BI, Git/GitHub, Postman
-
-## 🚀 Featured Projects
-
-- **[science-assistant](https://github.com/Gunqeq/science-assistant)** — AI chatbot for the Faculty of Science, Kasetsart University Sriracha, automating student inquiries with Flask + SQLAlchemy
+- **AI & APIs:** Gemini API, LlamaIndex, Hugging Face, OpenAI API, LINE Messaging API
+- **Data & Tools:** Power BI, Git/GitHub, Postman, Render
 
 ## 📫 Contact
 
