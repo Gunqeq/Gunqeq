@@ -8,6 +8,7 @@ I build AI chatbots and backend systems with Python. During my internship at Inn
 
 - **[travel-route-chatbot](https://github.com/Gunqeq/travel-route-chatbot)** — AI travel chatbot on LINE. Understands what users want (intent recognition with Gemini), then suggests routes and attractions using Google Maps and live weather data.
 - **[science-assistant](https://github.com/Gunqeq/science-assistant)** — AI assistant for the Faculty of Science, KU Sriracha. Answers student questions and serves official documents. Deployed on Render.
+- **[Lineshop](https://github.com/Gunqeq/lineshop)** — AI-powered customer service chatbot for online stores on LINE. Uses the Gemini API for natural-language understanding so it handles free-form questions instead of relying on fixed keywords.
 
 ## 🔧 Tech Stack
 
